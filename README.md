@@ -1,8 +1,9 @@
 # agent-zero
 
-This repo holds the `agent-zero` project directory.
+## What's inside
 
-## Layout
+This repository holds a single nested repository reference (`agent-zero/usr`, a gitlink) and ignore rules. The actual project content lives in the referenced repository, not here.
 
-- `agent-zero/usr` — nested repository reference (gitlink)
-- `.gitignore` — ignore rules
+## Status
+
+Pointer repository only — no code is stored directly in this repo.
